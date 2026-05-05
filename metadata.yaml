@@ -1,0 +1,6 @@
+name: astrbot_plugin_naraka
+description: "永劫无间战绩查询插件 - 通过小黑盒API查询玩家数据，使用Playwright本地渲染精美的二次元毛玻璃风格战绩卡片"
+author: "YourName"
+version: "1.0.0"
+repo: "https://github.com/yourname/astrbot_plugin_naraka"
+star_class: "NarakaPlugin"

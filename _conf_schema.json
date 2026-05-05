@@ -1,0 +1,32 @@
+{
+    "api_base_url": {
+        "description": "小黑盒API服务地址",
+        "type": "string",
+        "hint": "例如: http://localhost:8000 或你部署的远程地址",
+        "default": "http://localhost:8000"
+    },
+    "show_heroes": {
+        "description": "默认是否显示英雄使用数据",
+        "type": "bool",
+        "hint": "设为 true 则查询时默认显示英雄数据，用户也可通过 -h 参数临时开启",
+        "default": false
+    },
+    "show_weapons": {
+        "description": "默认是否显示武器使用数据",
+        "type": "bool",
+        "hint": "设为 true 则查询时默认显示武器数据，用户也可通过 -w 参数临时开启",
+        "default": false
+    },
+    "max_matches": {
+        "description": "最多显示的比赛记录数",
+        "type": "int",
+        "hint": "渲染图片中最多显示多少条近期比赛记录，过多可能导致图片过长",
+        "default": 10
+    },
+    "viewport_width": {
+        "description": "渲染视窗宽度(px)",
+        "type": "int",
+        "hint": "Playwright 渲染时的视窗宽度，影响最终图片宽度",
+        "default": 800
+    }
+}
